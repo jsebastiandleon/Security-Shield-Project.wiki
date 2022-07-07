@@ -35,7 +35,7 @@ El proyecto cuenta con un módulo capaz de detectar fugas de humo y/o gas que pu
 
 
 
-### Módulo 1 (Detección de Anomalías):
+### Módulo 2 (Detección de Anomalías):
 
 
 <p align="center">
@@ -43,7 +43,7 @@ El proyecto cuenta con un módulo capaz de detectar fugas de humo y/o gas que pu
 </p>
 
 
-### Módulo 2 (Detección de Movimiento No Deseado):
+### Módulo 3 (Detección de Movimiento No Deseado):
 
 
 <p align="center">
@@ -51,7 +51,7 @@ El proyecto cuenta con un módulo capaz de detectar fugas de humo y/o gas que pu
 </p>
 
 
-### Módulo 3 (Monitoreo Puertas y/o Ventanas):
+### Módulo 4 (Monitoreo Puertas y/o Ventanas):
 
 
 <p align="center">
