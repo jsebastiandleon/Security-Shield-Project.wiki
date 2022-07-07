@@ -6,7 +6,7 @@
 </p>
 
 
-El ESP32 es usado en el proyecto para procesar todos los datos recibidos por los demás módulos y tomar decisiones con respecto a dichos datos. Sus características son las siguientes:
+El ESP32 es usado en el proyecto para procesar todos los datos recibidos por los demás módulos y tomar decisiones con respecto a dichos datos. Sus características son las siguientes [1]:
 
 * Integra un receptor / emisor Bluetooth, con 32 entradas E/S digitales sobre una CPU de 32 bits.
 * Procesador Tensilica Xtensa 32bits LX6 de hasta 240 MHz.
@@ -26,38 +26,6 @@ El ESP32 es usado en el proyecto para procesar todos los datos recibidos por los
 * Energía y datos vía conector microUSB 5 VDC.
 
 
-### *NodeMCU ESP8266 V2*
-
-
-<p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/162795294-3aac7b9c-6aa4-4508-b527-817659e12cfa.png" width="400">
-</p>
-
-En el proyecto se utiliza un ESP8266 por cada módulo (a excepción del módulo principal y el módulo 2) para recibir los datos medidos por cada uno de los sensores, realizando un pre-procesamiento de dichos datos según sea el caso. Además, se encargan de entregar los resultados al módulo principal. Las características del ESP8266 son las siguientes:
-
-* Tiene como núcleo un SoM ESP-12E que a su vez está basado en el SoC Wi-Fi ESP8266.
-* Integra además el conversor USB-Serial TTL CP2102 y un conector micro-USB necesario para la programación y comunicación a PC.
-* Posee un regulador de voltaje de 3.3V en placa, esto permite alimentar la placa directamente del puerto micro-USB o por los pines 5V y GND.
-* Los pines de entradas/salidas (GPIO) trabajan a 3.3V por lo que para conexión a sistemas de 5V es necesario utilizar conversores de nivel.
-* Viene con un firmware pre-instalado que permite trabajar con el lenguaje interpretado LUA, enviandole comandos mediante el puerto serial (Chip conversor USB-serial CP2102). Además, permite el desarrollo de aplicaciones en diferentes lenguajes como: Arduino, MicroPython, C/C++, Scratch, entre otros.
-* El SoC (System On a Chip) ESP8266 integra un potente microcontrolador con arquitectura de 32 bits y conectividad Wi-Fi.
-* El SoM (System on Module) ESP-12E integra en un módulo el SoC ESP8266, una memoria FLASH, un cristal oscilador y una antena WiFi en su PCB.
-* Voltaje de Alimentación: 5V DC.
-* Frecuencia de Reloj: 80 MHz / 160 MHz.
-* Instruction RAM: 32 KB.
-* Data RAM: 96 KB.
-* Memoria Flash Externa: 4 MB.
-* Pines Digitales GPIO: 17 (4 pueden configurarse como PWM a 3V3).
-* Pin Analógico ADC: 1 (0-1V).
-* Puerto Serial UART: 2.
-* 802.11 b/g/n.
-* Potencia de salida de +19.5 dBm en modo 802.11b.
-* Corriente de fuga menor a 10 μA.
-* Consumo de potencia Standby < 1.0mW (DTIM3).
-* Interface I2S para apliaciones de audio de alta calidad.
-* Reguladores de voltaje lineales "low-dropout" en chip.
-
-
 ### *ESP32-CAM*
 
 
@@ -65,7 +33,7 @@ En el proyecto se utiliza un ESP8266 por cada módulo (a excepción del módulo 
 <img src="https://user-images.githubusercontent.com/82488285/162795518-86eb8827-2ba9-493d-928a-39a2a98ef25e.png" width="400">
 </p>
 
-La ESP32-CAM es utilizada para capturar imágenes de un posible movimiento no deseado para su posterior identificación. Este módulo se encarga de enviarle dichas fotos al módulo principal para dicha identificación. Las características del ESP-CAM son las siguientes:
+La ESP32-CAM es utilizada para capturar imágenes de un posible movimiento no deseado para su posterior identificación. Este módulo se encarga de enviarle dichas fotos al módulo principal para dicha identificación. Las características del ESP-CAM son las siguientes [2]:
 
 * Permite hacer streaming de vídeo e imágenes y servirlas a la red creando un servidor local en el mismo chip.
 * Aún con toda la carga de procesamiento computacional, el ESP32 aún tiene potencia para hacer otras tareas como reconocimiento facial.
@@ -97,7 +65,7 @@ La ESP32-CAM es utilizada para capturar imágenes de un posible movimiento no de
 <img src="https://user-images.githubusercontent.com/82488285/162796111-5e2a5bc4-4d76-4016-ad09-993953034b36.png" width="400">
 </p>
 
-El sensor MQ2 es utilizado para la detección de altos niveles de humo (representando un incendio) y de altos niveles de gas (posible intoxicación y/o inicio de incendio). Las características de dicho sensor son las siguientes:
+El sensor MQ2 es utilizado para la detección de altos niveles de humo (representando un incendio) y de altos niveles de gas (posible intoxicación y/o inicio de incendio). Las características de dicho sensor son las siguientes [3]:
 
 * El MQ-2 puede detectar concentraciones humo y gas combustible de 300 a 10000 ppm (partes por millón).
 * Tiene una alta sensibilidad (Rin aire / gas típico de Rin ≥ 5) y un tiempo de respuesta rápido (≤ 10 segundos).
@@ -114,6 +82,37 @@ El sensor MQ2 es utilizado para la detección de altos niveles de humo (represen
 * Voltaje 10.Measuring: ≤ 24 V.
 
 
+### *BME280*
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/82488285/177833411-1478d107-a43c-4a36-aa32-ef3084cd795c.png" width="400">
+</p>
+
+El sensor BME280 es utilizado para la detección de altas temperaturas y bajos niveles de humedad (representando un posible incendio). Las características de dicho sensor son las siguientes [4]:
+
+* Integra en un solo dispositivo sensores de presión atmosférica, temperatura y humedad relativa, con gran precisión, bajo consumo energético y un formato ultra compacto
+* Se basa en tecnología BOSCH piezo-resistiva con gran robustez EMC, alta precisión y linealidad, así como con estabilidad a largo plazo.
+* Se conecta directamente a un microcontrolador a través de I2C o SPI.
+* La etapa de sensado de presión es similar al sensor BMP280, y por lo tanto es superior al BMP180.
+* En cuando al sensor de humedad relativa presenta un desempeño sobresaliente comparado a los sensores DHT22 o DHT21.
+* Puede ser utilizado para calcular la altitud con gran precisión (barómetro), por lo que es un sensor muy utilizado en sistemas de Autopiloto para Drones (UAVs) entregando medidas de altitud con una precisión de hasta 1m.
+* Otras aplicaciones son: Monitoreo de clima, Internet de las Cosas, Monitor de salud/fitness, Automatización del hogar o Domótica y Aire acondicionado.
+* Voltaje de Operación: 1.8V - 3.3V DC
+* Interfaz de comunicación: I2C o SPI (3.3V)
+* Rango de Presión: 300 a 1100 hPa (0.3-1.1bar)
+* Resolución: 0.16 Pa
+* Precisión absoluta: 1 hPa
+* Rango de Temperatura: -40°C a 85°C
+* Resolución de temperatura: 0.01°C
+* Precisión Temperatura: 1°C
+* Rango de Humedad Relativa: 0-100% RH
+* Precisión de HR: ±3%
+* Rango de altura medible: 0-9100 metros
+* Ultra-bajo consumo de energía
+* Completamente calibrado
+* Frecuencia de Muestreo: 157 Hz (máx.)
+
+
 ### *GSM GPRS SIM800L V2.0*
 
 
@@ -121,7 +120,7 @@ El sensor MQ2 es utilizado para la detección de altos niveles de humo (represen
 <img src="https://user-images.githubusercontent.com/82488285/164934247-c4da0bd2-d571-42d6-baca-6dcdc7e2347d.png" width="400">
 </p>
 
-El módulo GSM es utilizado para alertar a las autoridades en caso de emergencia mediante una llamada (o SMS) al 123 y/o a una persona de confianza. Las características de este módulo son las siguientes:
+El módulo GSM es utilizado para alertar a las autoridades en caso de emergencia mediante una llamada (o SMS) al 123 y/o a una persona de confianza. Las características de este módulo son las siguientes [5]:
 
 * Este módulo trabaja con tarjetas de telefonía celular, por lo que cuentan con un código IMEI para su registro, pero debido a inconvenientes de fabricación en el mercado chino, están llegando con un IMEI diferente al descrito en la etiqueta. Por consiguiente se sugiere que al momento de instalar la Sim Card de telefonía celular, llamar a atención al cliente del operador elegido y por medio de un asesor solicitar el registro del IMEI original del módulo (obtenido por comandos AT) junto con el número de la Sim Card a usarse, para así evitar futuros bloqueos del módulo.
 * Es un dispositivo quad-band GSM/GPRS, trabaja en las frecuencias GSM850MHz, EGSM900MHz, DCS1800MHz y PCS1900MHz.
@@ -152,7 +151,7 @@ El módulo GSM es utilizado para alertar a las autoridades en caso de emergencia
 <img src="https://user-images.githubusercontent.com/82488285/162796623-381d873d-df4d-441e-aa71-d5b5983336b8.png" width="400">
 </p>
 
-El sensor PIR es utilizado para detectar un posible movimiento no deseado para su posterior identificación. Las características de este sensor son las siguientes:
+El sensor PIR es utilizado para detectar un posible movimiento no deseado para su posterior identificación. Las características de este sensor son las siguientes [6]:
 
 * Tiene 3 pines de conexión +5V, OUT (3.3V) y GND, y dos resistencias variables de calibración (Ch1 y RL2).
 * Con la resistencia Ch1 se establece el tiempo que se va a mantener activa la salida del sensor. Una de las principales limitaciones de este módulo es que el tiempo mínimo que se puede establecer es de más o menos 3 segundos. Si se cambia la resistencia por otra de 100 kΩ, se puede bajar el tiempo mínimo a más o menos 0,5 segundos.
@@ -175,7 +174,7 @@ El sensor PIR es utilizado para detectar un posible movimiento no deseado para s
 <img src="https://user-images.githubusercontent.com/82488285/162848011-a10ca745-b823-44db-a6c8-3cef3b46d7ae.png" width="400">
 </p>
 
-El sensor magnético se utiliza para detectar la apertura no deseada de puertas y/o ventanas en el hogar. Este sensor presenta las siguientes características:
+El sensor magnético se utiliza para detectar la apertura no deseada de puertas y/o ventanas en el hogar. Este sensor presenta las siguientes características [7]:
 
 * Contact Configuration:	SP-NO.
 * Maximum Switching Current:	100 mA.
@@ -187,3 +186,17 @@ El sensor magnético se utiliza para detectar la apertura no deseada de puertas 
 * Operating Time Including Bounce:	0.6 ms
 
 ## Referencias
+
+[1] "ESP-32", Sigma Electrónica, 2022. Disponible en: https://www.sigmaelectronica.net/producto/esp-32/
+
+[2] "ESP32 CAM Modulo WiFi con Bluetooth y Camara OV2640 2MP", Ferretrónica, 2022. Disponible en: https://ferretronica.com/products/esp32-cam-modulo-wifi-con-bluetooth-y-camara-ov2640-2mp#:~:text=Compartir%20en%20Pinterest-,ESP32%20CAM%20Modulo%20WiFi%20con%20Bluetooth%20y%20Camara%20OV2640%202MP,de%201%2F4%20de%20pulgada
+
+[3] "SENSOR MQ-2 GAS NATURAL Y GLP", Naylamp Mechatronics, 2022. Disponible en: https://naylampmechatronics.com/sensores-gas/71-sensor-mq-2-gas-natural-y-glp.html
+
+[4] "SENSOR DE PRESIÓN, TEMPERATURA Y HUMEDAD BME280", Naylamp Mechatronics, 2022. Disponible en: https://naylampmechatronics.com/sensores-posicion-inerciales-gps/357-sensor-de-presion-temperatura-y-humedad-bme280.html#:~:text=El%20sensor%20BME280%20integra%20en,con%20estabilidad%20a%20largo%20plazo.
+
+[5] "MODULO GSM GPRS SIM800L CON ANTENA METALICA", Mactronica, 2022. Disponible en: https://www.mactronica.com.co/modulo-gsm-gprs-sim800l-con-antena-metalica
+
+[6] "Sensor de movimiento PIR HC-SR501", Electronilab, 2022. Disponible en: https://electronilab.co/tienda/sensor-de-movimiento-pir-hc-sr501/
+
+[7] "SP-NO Reed Switch, 100mA 24V ac/dc", RS Delivers, 2022. Disponible en: https://mt.rsdelivers.com/product/cynergy3/tra211g/15-20/sp-no-reed-switch-100ma-24v-ac/dc/2293664
