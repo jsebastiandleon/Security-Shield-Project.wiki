@@ -42,7 +42,7 @@ En este se puede observar la parte correspondiente al pedido de datos por parte 
 ### Módulo 1 (GSM):
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/177842390-2eb2ce61-fad9-4b54-9181-79fe00f1ad93.png" width="600">
+<img src="https://user-images.githubusercontent.com/82488285/177842593-2699080a-c869-4c52-b79f-434b5106dec5.png" width="600">
 </p>
 
 ### Módulo 2 (Detección de Anomalías):
