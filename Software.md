@@ -10,9 +10,9 @@
 
 # Crear el bot.
 
-`línea de código`
 
-```
+
+```py
 
 from utelegram import Bot
 
