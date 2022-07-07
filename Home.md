@@ -23,6 +23,7 @@ El proyecto cuenta con un módulo capaz de detectar fugas de humo y/o gas que pu
 <img src="https://user-images.githubusercontent.com/82488285/177821186-c23a180e-9b8c-4b36-8f82-8d37f7e76158.jpeg" width="900">
 </p>
 
+En este se puede observar la parte correspondiente al pedido de datos por parte del usuario, el cual se realiza por medio de la interfaz de Telegram. Además, se puede observar el procedimiento por el cual se determina si se debe enviar una alerta dependiendo de los datos recopilados por los sensores de cada módulo.
 
 ## Materiales Requeridos
 
@@ -68,10 +69,22 @@ El proyecto cuenta con un módulo capaz de detectar fugas de humo y/o gas que pu
 
 ## Requerimientos Funcionales
 
+El sistema debe ser capaz como mínimo de satisfacer los siguientes requisitos:
 
+- Brindar una interfaz sencilla e intuitiva para el usuario.
+- Permitir la correcta lectura de cada uno de los sensores.
+- Analizar debidamente los datos medidos por los sensores.
+- Alertar al usuario en caso de alguna anomalía en los datos recibidos.
+- Pedir confirmación al usuario acerca de si se trata de una falsa alarma.
+- Enviar un SMS o realizar una llamada en caso de emergencia.
+- Brindar información al usuario cuando este lo solicite.
 
 ## Requerimientos No Funcionales
 
+- Ser estéticamente aceptable, presentando un diseño modular (dividido por módulos).
+- Ser lo más seguro posible, ante un posible hackeo.
+- La alimentación debe durar lo más posible sin necesidad de recargarla mediante la etapa de carga diseñada (aproximadamente 1 día).
+- Operar independientemente de la conexión a internet, enviando mensajes SMS en caso de que dicha conexión se interrumpa.
 
 ## Hardware vs Software
 
