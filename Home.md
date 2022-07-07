@@ -66,4 +66,10 @@ El proyecto cuenta con un módulo capaz de detectar fugas de humo y/o gas que pu
 ## Requerimientos No Funcionales
 
 
+## Hardware vs Software
+
+***Hardware:*** La obtención y tratamiento de datos se realiza por hardware.
+
+***Software:*** La transmisión (WiFi) y la interfaz de usuario (Telegram) se realizan por software.
+
 ## Referencias
