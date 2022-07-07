@@ -1,5 +1,31 @@
 ## Módulo 1 (GSM)
 
+#Configuración del sim800l.
+
+```py
+
+gsm = machine.UART(2, 115200)
+   
+```
+
+#Funciones del GSM.
+
+A través de comandos AT es posible configurar el número al que se desea enviar el mensaje y el mensaje que se le desea enviar a dicho número.
+
+```py
+
+def sim800l():
+    gsm.write('AT+CMGF=1\r')
+    utime.sleep(2)
+    gsm.write('AT+CMGS="+123"\rLlamando a emergencias\r')
+    utime.sleep(2)
+    gsm.write('\x1A')
+    gsm.read()
+    gsm.read()
+    bot.send_message(chat_id=id, text='Llamando a emergencias')
+
+```
+
 ## Módulo 2 (Detección de Anomalías)
 
 ## Módulo 3 (Detección de Movimiento No Deseado)
