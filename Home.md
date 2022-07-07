@@ -30,7 +30,7 @@ En este se puede observar la parte correspondiente al pedido de datos por parte 
 - Módulos ESP32
 - ESP32-CAM con cámara OV2640
 - Sensor de gas MQ2
-- Sensor de temperatura y humedad XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+- Sensor de temperatura y humedad BME280
 - Módulo celular GSM GPRS SIM800L V2.0 con antena
 - Sensor de movimiento PIR HC-SR501
 - Cerraduras magnéticas Reed Switch
