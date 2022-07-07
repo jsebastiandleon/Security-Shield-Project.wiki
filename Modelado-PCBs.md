@@ -6,7 +6,5 @@
 
 ## GSM
 
-## Telegram
-
 
 ## Referencias
