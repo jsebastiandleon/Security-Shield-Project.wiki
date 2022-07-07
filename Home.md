@@ -91,5 +91,3 @@ El sistema debe ser capaz como mínimo de satisfacer los siguientes requisitos:
 ***Hardware:*** La obtención y tratamiento de datos se realiza por hardware.
 
 ***Software:*** La transmisión (WiFi) y la interfaz de usuario (Telegram) se realizan por software.
-
-## Referencias
