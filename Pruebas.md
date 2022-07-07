@@ -4,6 +4,13 @@ Con respecto a esta etapa se verificó el correcto funcionamiento de la placa vi
 
 ## Prueba de los Módulos con Telegram
 
+El bot utilizado para las pruebas se ilustra a continuación:
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/82488285/177827411-a5420198-353a-4277-9e7a-9718ff0aeab5.jpeg" width="400">
+
+</p>
+
 ### Inicio
 
 Para empezar a utilizar la plataforma de Telegram se debe empezar escribiendo el comando `/help`, con lo cual se despliega el menú principal:
