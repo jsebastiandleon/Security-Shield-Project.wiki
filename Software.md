@@ -1,6 +1,6 @@
 ## Módulo 1 (GSM)
 
-#Configuración del sim800l.
+### Configuración del sim800l.
 
 ```py
 
@@ -8,7 +8,7 @@ gsm = machine.UART(2, 115200)
    
 ```
 
-#Funciones del GSM.
+### unciones del GSM.
 
 A través de comandos AT es posible configurar el número al que se desea enviar el mensaje y el mensaje que se le desea enviar a dicho número.
 
@@ -32,7 +32,7 @@ def sim800l():
 
 ## Módulo 4 (Monitoreo Puertas y/o Ventanas)
 
-#Configuración del reed switch.
+### Configuración del reed switch.
 
 ```py
 
@@ -41,7 +41,7 @@ reed = Pin(19, Pin.IN, Pin.PULL_UP)
 ```
 Se toma el GPIO 19 de la ESP32 y se configura como una entrada y PULL_UP.
 
-# Funciones del sensor.
+### Funciones del sensor.
 
 Básicamente se configura para que funcione como cualquier interruptor.
 
@@ -80,7 +80,7 @@ def reed_alert():
 
 ## Telegram
 
-# Crear el bot.
+### Crear el bot.
 
 ```py
 
@@ -94,7 +94,7 @@ bot = Bot(TOKEN)
 
 El TOKEN del bot es posible solicitarlo al momento de su creación a través del BotFather en la aplicación de telegram.
 
-# Añadir comandos para el bot.
+### Añadir comandos para el bot.
 
 Es posible crear una especie de funciones que son activadas a través de comandos insertados por el usuario en el chat del bot (los comandos deben empezar con '/' ).
 
@@ -110,7 +110,7 @@ def start(update):
 En el anterior ejemplo al escribir en el chat del bot '/Saludar' recibiremos como respuesta por parte del bot un mensaje con un 'Hola'.
 
  
-# Hacer que el bot responda a ciertos mensajes.
+### Hacer que el bot responda a ciertos mensajes.
 
 Es posible crear una especie de funciones que se activan al escribir ciertos mensajes en el chat del bot sin necesidad de usar el formato para comandos descrito previamente. Un ejemplo en el siguiente código muestra como al escribir las palabras 'Perro y Gato' el bot responde con 'Son mascotas'.
 
@@ -135,7 +135,7 @@ bot.send_message(chat_id=id, text='Mensaje que desee enviar')
 Con esta función es posible hacer que el bot envie un mensaje sin necesidad de haber recibido un comando previamente, solo es necesario ingresar como parámetros el ID del chat y el mensaje que desee que el bot envie.
 
 
-# Inicializar el Bot.
+### Inicializar el Bot.
 
 ```py
 
