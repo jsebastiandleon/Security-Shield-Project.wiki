@@ -1,10 +1,10 @@
-## MQ2
+## Módulo 1 (GSM)
 
-## PIR - Cámara
+## Módulo 2 (Detección de Anomalías)
 
-## Reed Switch
+## Módulo 3 (Detección de Movimiento No Deseado)
 
-## GSM
+## Módulo 4 (Monitoreo Puertas y/o Ventanas)
 
 ## Telegram
 
