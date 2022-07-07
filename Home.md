@@ -83,7 +83,7 @@ El sistema debe ser capaz como mínimo de satisfacer los siguientes requisitos:
 
 - Ser estéticamente aceptable, presentando un diseño modular (dividido por módulos).
 - Ser lo más seguro posible, ante un posible hackeo.
-- La alimentación debe durar lo más posible sin necesidad de recargarla mediante la etapa de carga diseñada (aproximadamente 1 día).
+- La alimentación debe durar lo más posible sin necesidad de recargarla mediante la etapa de carga diseñada (aproximadamente 1 día de duración).
 - Operar independientemente de la conexión a internet, enviando mensajes SMS en caso de que dicha conexión se interrumpa.
 
 ## Hardware vs Software
