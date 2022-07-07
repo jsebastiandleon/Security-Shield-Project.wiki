@@ -5,7 +5,6 @@
 ```py
 
 gsm = machine.UART(2, 115200)
-   
 ```
 
 ### Funciones del GSM.
@@ -37,7 +36,6 @@ def sim800l():
 ```py
 
 reed = Pin(19, Pin.IN, Pin.PULL_UP)
-   
 ```
 Se toma el GPIO 19 de la ESP32 y se configura como una entrada y PULL_UP.
 
