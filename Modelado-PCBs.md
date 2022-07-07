@@ -41,9 +41,25 @@ Para los botones de Boot y Enable se colocan resistencias de 10KOhm y en paralel
 
 ## Módulo 1 (GSM)
 
+Para este módulo se el SIM800L el cual es un módulo de telefonía móvil GSM/GPRS Quad-Band,  que trabaja en las bandas de 850, 900, 1800 y 1900 MHz. Este dispositivo permite enviar los mensajes SMS a otro dispositivo como un celular y por ende se le debe introducir una Simcard (2G). La conexión del módulo es sencilla, simplemente debemos alimentarlo con una tensión de 3.3v y conectar los pines de comunicación RX y TX del SIM800L a los pines TX y RX de la ESP32 como se ve a continuación:
+
 <p align="center">
 <img src="https://user-images.githubusercontent.com/30605073/177811701-2c71bd08-c2f5-4588-848e-3234c2af4f53.png" width="400">
 </p>
+
+Con respecto al diseño de PCB se coloca toda la parte de potencia en la parte inferior de la misma, mientras que la esp32 y la parte de control del módulo en el extremo superior con el objetivo de evitar interferencias debido a cambios de temperatura o ruidos que puedans er introducidos a las señales analógicas que reciben algunos módulos de este proyecto.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/30605073/177818696-21890ea1-8845-4003-a30f-f0058c01432f.png" width="250">
+</p>
+
+El diseño en 3D de este módulo queda de la siguiente forma:
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/30605073/177818721-b095e866-e5be-4eb0-8d6b-0a46d2a26c41.png" width="250">
+</p>
+
+
 
 
 ## Módulo 2 (Detección de Gas y humo)
