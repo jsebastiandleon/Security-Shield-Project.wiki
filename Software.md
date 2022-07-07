@@ -10,7 +10,7 @@
 
 `línea de código`
 
-```
+```python
 <?php
   echo "fragmento largo de código";
 ?>
