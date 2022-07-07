@@ -33,10 +33,11 @@ Con este se envió un SMS a la persona de confianza para alertar sobre una anoma
 Para probar el módulo del MQ2 se procede a escribir el comando `gas`:
 
 <p align="center">
-<img src="" width="400">
+<img src="https://user-images.githubusercontent.com/30605073/177820424-9de9ee36-51b6-407e-85d5-92ab1c910115.jpeg" width="400">
 </p>
 
-En este se puede observar que .....
+
+En este se puede observar las lecturas de Gas y Metano.
 
 ### Módulo 3 (Detección de Movimiento No Deseado)
 
@@ -53,7 +54,7 @@ En este se puede observar que el sistema captura una foto del lugar y la envía 
 Por último, para probar el módulo del reed switch se procede a escribir el comando `puerta`:
 
 <p align="center">
-<img src="" width="400">
+<img src="https://user-images.githubusercontent.com/30605073/177820437-3af2a649-8681-4375-a68c-4466b32d5917.jpeg" width="400">
 </p>
 
 En este se puede observar que el sistema indica si la puerta está abierta o cerrada, según sea el caso.
