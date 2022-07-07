@@ -29,10 +29,10 @@ Para probar el módulo GSM se procede a escribir el comando `123`:
 <img src="https://user-images.githubusercontent.com/82488285/177810343-5ac5391a-d40d-404a-b312-62748344693a.jpeg" width="400">
 </p>
 
-Con este se envió un SMS a la persona de confianza para alertar sobre una anomalía preconfigurada en el código:
+Con este se envió un SMS al usuario para avisarle que se llamará a emergencias debido a una anomalía preconfigurada en el código:
 
 <p align="center">
-<img src="" width="400">
+<img src="https://user-images.githubusercontent.com/82488285/177836315-cc2625bb-5edd-465f-ab66-f64463a1e04a.jpeg" width="400">
 </p>
 
 ### Módulo 2 (Detección de Anomalías)
@@ -44,7 +44,7 @@ Para probar el módulo del MQ2 se procede a escribir el comando `gas`:
 </p>
 
 
-En este se puede observar las lecturas de Gas y Metano.
+En este se puede observar las lecturas de metano y humo.
 
 ### Módulo 3 (Detección de Movimiento No Deseado)
 
