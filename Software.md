@@ -122,7 +122,7 @@ def hello(update):
 
 ```
 
-# Enviar mensajes.
+### Enviar mensajes.
 
 Otra forma de enviar mensajes es a través de la siguiente función:
 
