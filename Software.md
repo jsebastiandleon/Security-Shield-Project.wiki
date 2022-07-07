@@ -27,6 +27,26 @@ def sim800l():
 
 ## Módulo 2 (Detección de Anomalías)
 
+En este caso se programó un código que permitiera avisarle al usuario cuando los niveles de metano o de humo eran peligrosos. Para esto se construyó la siguiente tabla [1] [2]:
+
+| Nivel de Seguridad | Metano (ppm) | Humo (ppm) | Tiempo de Exposición Máximo |
+| ------------- | ------------- | ------------- | ------------- |
+| Seguro  | <5300  | <550 | NA |
+| Bajo  | 5300 - 10000  | 550 - 600 | 8 horas |
+| Medio | 10000 - 50000 | 600 - 800 | 1 hora |
+| Alto | 50000 - 150000 | 800 - 1000 | 30 minutos |
+| Peligroso | >150000 | >1000 | 15 minutos |
+
+Con esto entonces se le enviaba una alerta al usuario en caso de que se llegara a un nivel riesgoso, dándole algunas recomendaciones para llevar a cabo. Un ejemplo de esto es cuando el nivel de metano es de 10000 (Alto), el sistema le envía los siguientes mensajes:
+
+`"Niveles nocivos de gas para una exposición de hasta 30 min"`
+
+`"Se recomienda actuar rápido para reducir la fuga"`
+
+`"No prender un encendedor, luces, y evitar conectar y/o utilizar electrodomésticos"`
+
+Así mismo, se construyó una parte de código que permitiera indicar los datos de las mediciones del sensor cuando el usuario las pidiera.
+
 ## Módulo 3 (Detección de Movimiento No Deseado)
 
 ## Módulo 4 (Monitoreo Puertas y/o Ventanas)
@@ -158,3 +178,7 @@ bot.start_loop(main, (,))
 
 
 ## Referencias
+
+[1] S. Sheridan, L. Kalkstein, A. Kalkstein, S. Greene, "Methane and Natural Gas Exposure Limits", Epidemiology, 2011. Disponible en: https://journals.lww.com/epidem/Fulltext/2011/01001/Methane_and_Natural_Gas_Exposure_Limits.771.aspx
+
+[2] J. Berenguer, F. Bernal, "NTP 549: El dióxido de carbono en la evaluación de la calidad del aire interior", Centro Nacional de Condiciones de Trabajo, Ministerio de Trabajo y Asuntos Sociales de España, 2000. Disponible en: https://www.insst.es/documents/94886/327064/ntp_549.pdf/e9364a82-6f1b-4590-90e0-1d08b22e1074
