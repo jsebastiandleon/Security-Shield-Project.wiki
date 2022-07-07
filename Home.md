@@ -15,24 +15,23 @@
 
 Security Shield Crew es un proyecto de domótica orientado a la seguridad en un hogar, compuesto por un sistema embebido modular que permite la verificación del estado de seguridad del lugar. Está compuesto por cuatro módulos, cada uno orientado a la detección, procesamiento y alerta de eventos riesgosos que puedan comprometer la seguridad del usuario, así como también la del lugar de residencia. Cada uno de estos módulos tienen una alimentación independiente y se interconectan mediante la red WiFi del lugar, siendo ubicados en lugares específicos que pueden ser o no escogidos libremente por el usuario.
 
-El proyecto cuenta con un módulo capaz de detectar fugas de humo y/o gas que puedan ser nocivas para el usuario o que puedan iniciar un incendio. También cuenta con un módulo que detecta la presencia de movimiento no deseado en el hogar cuando se está ausente, presentando la opción de verificación visual mediante fotos tomadas por la(s) cámara(s) del módulo, las cuales se envían directamente al dispositivo móvil del usuario en tiempo real. Así mismo, se cuenta con un módulo adicional capaz de detectar la apertura no deseada de puertas y/o ventanas. Cuando se detecta una anomalía en cualquiera de los sensores que componen los módulos, se alerta al usuario mediante el uso de un parlante o buzzer o mediante mensajes de texto enviados vía Telegram / Whatsapp, dependiendo de la anomalía detectada. El módulo principal se encarga de procesar todos los datos recibidos por los demás sensores, actuando según la naturaleza de los mismos. Adicionalmente, este módulo es capaz de alertar a las autoridades en caso de emergencia mediante una llamada (o SMS) al 123 y/o a una persona de confianza.
+El proyecto cuenta con un módulo capaz de detectar fugas de humo y/o gas que puedan ser nocivas para el usuario o que puedan iniciar un incendio, además de un sensor de temperatura y humedad para corroborar una posible anomalía. También cuenta con un módulo que detecta la presencia de movimiento no deseado en el hogar cuando se está ausente, presentando la opción de verificación visual mediante fotos tomadas por la(s) cámara(s) del módulo, las cuales se envían directamente al dispositivo móvil del usuario en tiempo real. Así mismo, se cuenta con un módulo capaz de detectar la apertura no deseada de puertas y/o ventanas. El último módulo es capaz de alertar a las autoridades en caso de emergencia mediante una llamada (o SMS) al 123 y/o a una persona de confianza, esto mediante el uso de un dispositivo GSM. Cuando se detecta una anomalía en cualquiera de los sensores que componen los módulos, se alerta al usuario mediante mensajes de texto enviados vía Telegram o SMS, dependiendo de la anomalía detectada. Cada uno de los módulos se encargan de procesar todos los datos recibidos por los sensores correspondientes, actuando según la naturaleza de los mismos.
 
 
 ## Materiales Requeridos
 
-- Módulo ESP32
-- Módulos NodeMCU ESP8266 V2
+- Módulos ESP32
 - ESP32-CAM con cámara OV2640
 - Sensor de gas MQ2
+- Sensor de temperatura y humedad XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 - Módulo celular GSM GPRS SIM800L V2.0 con antena
 - Sensor de movimiento PIR HC-SR501
 - Cerraduras magnéticas Reed Switch
-- Parlante o Buzzer
 
 
 ## Composición Básica del Proyecto
 
-### Módulo Principal (Procesamiento):
+### Módulo 1 (GSM):
 
 
 
@@ -258,22 +257,6 @@ El sensor magnético se utiliza para detectar la apertura no deseada de puertas 
 * Contact Material:	Rhodium
 * Maximum Release Time: 0.05 ms
 * Operating Time Including Bounce:	0.6 ms
-
-
-### *Parlante / Buzzer*
-
-
-<p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/162848525-99e7818a-45b0-4700-bc31-e431889eb0e5.png" width="300">
-</p>
-
-El parlante o buzzer es utilizado para alertar al usuario de una posible emergencia, como lo es un incendio o una fuga de gas. Este parlante / buzzer tiene las siguientes características:
-
-* Voltaje: 4 a 8 VDC.
-* Corriente máxima: 30 mA / 5 VDC.
-* Frecuencia Resonante: 2500 ± 300 HZ.
-* Presión más suave => 85 db / 10 cm.
-* Temperatura de funcionamiento: -20 a 70 grados.
 
 
 ## Software
