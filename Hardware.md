@@ -186,14 +186,4 @@ El sensor magnético se utiliza para detectar la apertura no deseada de puertas 
 * Maximum Release Time: 0.05 ms
 * Operating Time Including Bounce:	0.6 ms
 
-
-## Software
-
-
-
-
-## Modelado en PCB e Impresión 3D
-
-
-
-
+## Referencias
