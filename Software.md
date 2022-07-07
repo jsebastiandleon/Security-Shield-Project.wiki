@@ -8,12 +8,20 @@
 
 ## Telegram
 
+# Crear el bot.
+
 `línea de código`
 
-```python
-<?php
-  echo "fragmento largo de código";
-?>
 ```
+
+from utelegram import Bot
+
+TOKEN = 'Inserta el token de tu bot'
+
+bot = Bot(TOKEN)
+
+```
+
+El TOKEN del bot es posible solicitarlo al momento de su creación a través del BotFather en la aplicación de telegram.
 
 ## Referencias
