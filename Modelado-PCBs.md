@@ -23,9 +23,21 @@ Es necesario colocar a la salida del módulo de carga de batería un regulador d
 
 ## ESP32.
 
+Creado y desarrollado por [Espressif Systems](https://www.digikey.com/es/supplier-centers/espressif-systems), ESP32, una serie de microcontroladores de bajo costo y de bajo consumo con sistema en chip con Wi-Fi y Bluetooth de modo dual integrados, es un avance para los ingenieros de automatización que no quieren verse envueltos en los matices de la radiofrecuencia (RF) y el diseño inalámbrico. Su bajo consumo de energía, sus múltiples entornos de desarrollo de código abierto y sus bibliotecas la hacen perfectamente adecuada para desarrolladores de todo tipo.
+
 <p align="center">
 <img src="https://user-images.githubusercontent.com/30605073/177811640-7135a113-2a77-4d8e-ad25-aae08cef6e27.png" width="400">
 </p>
+
+Para nuestro proyecto se decidió poner una regleta a aquellos pines que no se fueran a utilizar, esto con el objetivo de no desperdiciar los pines y así poder usar la placa en otros proyectos futuros.
+
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/30605073/177814464-d6aa7dbe-16da-4817-bc43-fb0709e47672.png" width="200">
+</p>
+
+Para los botones de Boot y Enable se colocan resistencias de 10KOhm y en paralelo capacitores de 0.1uF para evitar malos funcionamientos producto del efecto rebote en los botones.
+
 
 ## Módulo 1 (GSM)
 
@@ -34,15 +46,55 @@ Es necesario colocar a la salida del módulo de carga de batería un regulador d
 </p>
 
 
-## Módulo 2 (Detección de Anomalías)
+## Módulo 2 (Detección de Gas y humo)
+
+El MQ2 es un sensor muy sencillo de usar, ideal para medir concentraciones de gas GLP y GNV en el aire. Puede detectar concentraciones desde 300 hasta 10000 ppm. El módulo posee una salida analógica que proviene del divisor de voltaje que forma el sensor y una resistencia de carga. También tiene una salida digital que se calibra con un potenciómetro, esta salida tiene un Led indicador y la resistencia del sensor cambia de acuerdo a la concentración del gas en el aire.
+
+El MQ-2 es sensible a GLP, i-butano, propano, metano, alcohol, hidrogeno y humo, para este módulo simplemente se conecta la alimentación, la tierra y el GPIO34 a la salida análoga del sensor MQ2 como se muestra a continuación.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/30605073/177815190-d8a3913b-b031-448a-a397-07e1bfb162b6.png" width="400">
+</p>
+
+Con respecto al diseño de PCB se emplea el mismo diseño para la alimentación solo que se le insertan cuatro pines para conectar el modulo.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/30605073/177815791-1cf3f860-ef43-4712-87aa-37cd6cbc9cb0.png" width="250">
+</p>
+
+El diseño en 3D de este módulo queda de la siguiente forma:
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/30605073/177815805-d19b2eb2-aa6e-4998-b992-451d5ccf2568.png" width="250">
+</p>
+
+
+
+
 
 ## Módulo 3 (Detección de Movimiento No Deseado)
 
 ## Módulo 4 (Monitoreo Puertas y/o Ventanas)
 
+Un interruptor de lengüeta o reed switch o relé reed es un interruptor eléctrico activado por un campo magnético ya que cuando los contactos están normalmente abiertos se cierran en la presencia de un campo magnético. Este sensor se conecta al GPIO19 como se muestra a continuación:
+
 <p align="center">
 <img src="https://user-images.githubusercontent.com/30605073/177811681-84753d5e-051e-46c2-b2c3-a51009f54e14.png" width="200">
 </p>
+
+Con respecto al diseño de PCB se emplea el mismo diseño para la alimentación solo que se le insertan el reed switch.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/30605073/177817387-3476806c-34d2-4bc0-8102-311c92f45354.png" width="250">
+</p>
+
+El diseño en 3D de este módulo queda de la siguiente forma:
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/30605073/177817398-df4c8ef1-b590-4ee4-b16d-73846db60fc2.png" width="250">
+</p>
+
+
 
 
 ## Referencias
