@@ -8,7 +8,7 @@ gsm = machine.UART(2, 115200)
    
 ```
 
-### unciones del GSM.
+### Funciones del GSM.
 
 A través de comandos AT es posible configurar el número al que se desea enviar el mensaje y el mensaje que se le desea enviar a dicho número.
 
