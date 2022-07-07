@@ -6,6 +6,52 @@
 
 ## Módulo 4 (Monitoreo Puertas y/o Ventanas)
 
+#Configuración del reed switch.
+
+```py
+
+reed = Pin(19, Pin.IN, Pin.PULL_UP)
+   
+```
+Se toma el GPIO 19 de la ESP32 y se configura como una entrada y PULL_UP.
+
+# Funciones del sensor.
+
+Básicamente se configura para que funcione como cualquier interruptor.
+
+```py
+
+def reed_lecture():
+    if reed.value():
+        bot.send_message(chat_id=id, text='La puerta esta abierta')
+    else:
+        bot.send_message(chat_id=id, text='La puerta esta cerrada')
+
+```
+A través de la anterior función se está monitorendo constantemente el estado del interruptor (GPIO19), pues cuando se le acerca un imán al reed switch  este se cierra y conecta el GPIO19 a tierra dando como resultado un 0. Una vez que se retira el imán el reed switch se abre y debido a que el GPIO19 se configuro como PULL_UP entonces se tiene un 1 en el mismo.
+
+Por medio de la librería de telegram es posible enviar mensajes al usuario a través del bot para que este pueda conocer el estado de la puerta cuando lo desee.
+
+```py
+
+@bot.add_message_handler('^puerta|Puerta|PUERTA$')
+def puerta(update):
+    reed_lecture()
+
+```
+
+En caso de que la puerta se abra es posible notificarle al usuario por medio de una alerta en telegram representada por la siguiente función.
+
+```py
+
+def reed_alert():
+    if reed.value():
+        bot.send_message(chat_id=id, text='La puerta esta abierta') 
+
+```
+
+
+
 ## Telegram
 
 # Crear el bot.
