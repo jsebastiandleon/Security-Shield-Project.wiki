@@ -17,6 +17,12 @@ Security Shield Crew es un proyecto de domótica orientado a la seguridad en un 
 
 El proyecto cuenta con un módulo capaz de detectar fugas de humo y/o gas que puedan ser nocivas para el usuario o que puedan iniciar un incendio, además de un sensor de temperatura y humedad para corroborar una posible anomalía. También cuenta con un módulo que detecta la presencia de movimiento no deseado en el hogar cuando se está ausente, presentando la opción de verificación visual mediante fotos tomadas por la(s) cámara(s) del módulo, las cuales se envían directamente al dispositivo móvil del usuario en tiempo real. Así mismo, se cuenta con un módulo capaz de detectar la apertura no deseada de puertas y/o ventanas. El último módulo es capaz de alertar a las autoridades en caso de emergencia mediante una llamada (o SMS) al 123 y/o a una persona de confianza, esto mediante el uso de un dispositivo GSM. Cuando se detecta una anomalía en cualquiera de los sensores que componen los módulos, se alerta al usuario mediante mensajes de texto enviados vía Telegram o SMS, dependiendo de la anomalía detectada. Cada uno de los módulos se encargan de procesar todos los datos recibidos por los sensores correspondientes, actuando según la naturaleza de los mismos.
 
+## Diagrama de Bloques del Proyecto
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/82488285/177821186-c23a180e-9b8c-4b36-8f82-8d37f7e76158.jpeg" width="900">
+</p>
+
 
 ## Materiales Requeridos
 
@@ -27,6 +33,7 @@ El proyecto cuenta con un módulo capaz de detectar fugas de humo y/o gas que pu
 - Módulo celular GSM GPRS SIM800L V2.0 con antena
 - Sensor de movimiento PIR HC-SR501
 - Cerraduras magnéticas Reed Switch
+
 
 
 ## Composición Básica del Proyecto
